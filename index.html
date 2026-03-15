@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>San Andreas Police Department | تقديم</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #0b0b0b;
+            color: white;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('https://i.imgur.com/example_bg.jpg'); /* يمكنك تغيير الرابط بصورة خلفية */
+            background-size: cover;
+            height: 250px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            border-bottom: 4px solid #1a4a8e;
+        }
+        header img {
+            width: 100px;
+            margin-bottom: 10px;
+        }
+        header h1 {
+            margin: 0;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 2.5rem;
+        }
+        .container {
+            max-width: 800px;
+            margin: 20px auto;
+            background: #151515;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.5);
+        }
+        h2 {
+            color: #1a4a8e;
+            border-bottom: 2px solid #333;
+            padding-bottom: 10px;
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+        }
+        input[type="text"], input[type="number"], textarea, select {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #333;
+            background: #222;
+            color: white;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+        textarea {
+            height: 100px;
+            resize: vertical;
+        }
+        .btn-submit {
+            background-color: #1a4a8e;
+            color: white;
+            padding: 15px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1.1rem;
+            width: 100%;
+            transition: 0.3s;
+        }
+        .btn-submit:hover {
+            background-color: #123466;
+        }
+        .footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9rem;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/d/d7/LSPD_Logo.png" alt="Logo">
+    <h1>San Andreas Police Dept</h1>
+    <p>للخدمة والحماية - To Serve and Protect</p>
+</header>
+
+<div class="container">
+    <h2>استمارة الانضمام للشرطة</h2>
+    <p>يرجى تعبئة كافة البيانات المطلوبة بدقة. سيتم مراجعة طلبك من قبل القيادة العليا.</p>
+    
+    <form>
+        <div class="form-group">
+            <label>الاسم الكامل (داخل اللعبة):</label>
+            <input type="text" placeholder="مثال: Ahmed Mansour" required>
+        </div>
+
+        <div class="form-group">
+            <label>العمر الحقيقي:</label>
+            <input type="number" min="15" required>
+        </div>
+
+        <div class="form-group">
+            <label>رقم الهوية (ID):</label>
+            <input type="number" required>
+        </div>
+
+        <div class="form-group">
+            <label>لماذا ترغب في الانضمام للشرطة؟</label>
+            <textarea placeholder="اكتب أسبابك هنا..."></textarea>
+        </div>
+
+        <div class="form-group">
+            <label>هل لديك خبرة سابقة في الرول بلاي؟</label>
+            <select>
+                <option value="yes">نعم، خبير</option>
+                <option value="medium">متوسط</option>
+                <option value="no">لا، جديد</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <input type="checkbox" id="terms" required>
+            <label style="display: inline;" for="terms">أتعهد بالالتزام بكافة قوانين السيرفر وقوانين الجهاز العسكري.</label>
+        </div>
+
+        <button type="submit" class="btn-submit">إرسال الطلب</button>
+    </form>
+</div>
+
+<div class="footer">
+    &copy; 2024 San Andreas Police Department. جميع الحقوق محفوظة.
+</div>
+
+</body>
+</html>
